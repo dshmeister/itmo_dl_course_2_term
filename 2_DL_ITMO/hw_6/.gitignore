@@ -48,3 +48,12 @@ Thumbs.db
 # Logs
 *.log
 wandb/
+# Model artifacts  
+safety-lora-adapter/
+dpo-safety-adapter/
+*.pth
+*.pt
+*.bin
+*.safetensors
+checkpoint-*/
+
